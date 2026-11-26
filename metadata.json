@@ -1,0 +1,6 @@
+{
+  "name": "HABITX",
+  "description": "Premium Liquid Glass daily habit tracker with offline LocalStorage persistence, streaks, and weekly analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
